@@ -1,0 +1,3 @@
+k,Silhouette,Davies-Bouldin (lower=better),Calinski-Harabasz,ARI,NMI,Purity,Purity baseline
+2,0.335,1.561,877.089,0.047,0.079,0.302,0.2
+5,0.211,1.585,671.328,0.11,0.175,0.436,0.2
